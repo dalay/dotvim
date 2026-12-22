@@ -293,8 +293,8 @@ source $HOME/.vim/plugins.vim
 " F KEYS
 source $HOME/.vim/f-keys.vim
 " OPENCODE
-" /usr/bin/opencode — это GUI-клиент; CLI лежит внутри того же пакета
-let g:opencode_cmd = '/usr/share/opencode/opencode-cli'
+" /usr/bin/opencode — это GUI-клиент (если установлена десктоп-версия); CLI лежит внутри того же пакета
+" let g:opencode_cmd = '/usr/share/opencode/opencode-cli'
 " Модель для ,oa/,oe (opencode run). Пусто — модель OpenCode по умолчанию.
 " Пример: let g:opencode_model = 'opencode/big-pickle'  (список: :OpenCodeModel <Tab>)
 " Для TUI (,oo) модель задаётся в самом TUI (/models) или полем "model" в opencode.jsonc
